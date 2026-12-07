@@ -1,11 +1,11 @@
 {
-  "generado_utc": "2026-12-07T06:37:06Z",
-  "generado_madrid": "2026-12-07 07:37:06 CET",
-  "disparador": "workflow_dispatch",
-  "origen": "manual",
-  "programado_utc": "",
-  "deriva_programacion_min": null,
+  "generado_utc": "2026-12-07T17:21:50Z",
+  "generado_madrid": "2026-12-07 18:21:50 CET",
+  "disparador": "schedule",
+  "origen": "",
+  "programado_utc": "2026-12-07T05:10:00Z",
+  "deriva_programacion_min": 702.0,
   "deriva_cola_min": 0.0,
-  "run_id": "47761707421",
-  "run_url": "https://github.com/malevolisco/adrigasolineras/actions/runs/47761707421"
+  "run_id": "47871697176",
+  "run_url": "https://github.com/malevolisco/adrigasolineras/actions/runs/47871697176"
 }
