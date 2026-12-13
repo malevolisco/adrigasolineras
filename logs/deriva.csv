@@ -391,3 +391,4 @@ creado_utc,evento,origen,cron,programado_utc,iniciado_utc,deriva_programacion_mi
 2026-12-12T08:10:17Z,schedule,,"10 16 * * *",2026-12-11T16:10:00Z,2026-12-12T08:10:17Z,960.3,0.0,skipped,48950788409
 2026-12-12T17:10:22Z,workflow_dispatch,manual,"",,2026-12-12T17:10:22Z,,0.0,success,49002058189
 2026-12-12T20:36:57Z,schedule,,"10 5 * * *",2026-12-12T05:10:00Z,2026-12-12T20:36:57Z,927.0,0.0,skipped,49023304607
+2026-12-13T06:10:22Z,workflow_dispatch,manual,"",,2026-12-13T06:10:22Z,,0.0,success,49075283535
